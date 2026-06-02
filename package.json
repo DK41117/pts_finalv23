@@ -1,0 +1,15 @@
+{
+  "name": "pts-finalv23",
+  "version": "1.0.0",
+  "description": "Precision Tech Solutions - GPS Tracking & Vehicle Security Solutions",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
